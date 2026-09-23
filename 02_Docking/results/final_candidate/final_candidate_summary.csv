@@ -1,0 +1,2 @@
+ZINC_ID,compound_name,class,role,docking_affinity,best_pose_rank,n_poses,minimum_Zn_N_distance,rank_of_min_Zn_N,top_pose_Zn_N,top_pose_coordinates,first_coordinating_rank,first_coordinating_affinity,zinc_coordination_yes_no,selected_candidate_yes_no,molecular_weight,smiles
+ZINC000000057255,chlorthalidone,primary sulfonamide,test,-30.906,1,13,1.927,1,1.927,yes,1,-30.906,yes,yes,338.8,C1=CC=C2C(=C1)C(=O)NC2(C3=CC(=C(C=C3)Cl)S(=O)(=O)N)O

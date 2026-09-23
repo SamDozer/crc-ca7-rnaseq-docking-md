@@ -1,0 +1,27 @@
+               :-) GROMACS - gmx trjconv, 2026.3-conda_forge (-:
+
+Executable:   /home/hossam/miniforge3/envs/md/bin.AVX2_256/gmx
+Data prefix:  /home/hossam/miniforge3/envs/md
+Working dir:  /mnt/c/Users/Hossam/CRC_MD_project/md_run
+Command line:
+  gmx trjconv -s step5_4.tpr -f step5_4.xtc -o sasa_out/whole_4.xtc -pbc mol -ur compact -n index.ndx
+
+Will write xtc: Compressed trajectory (portable xdr format): xtc
+Reading file step5_4.tpr, VERSION 2026.3-conda_forge (single precision)
+Reading file step5_4.tpr, VERSION 2026.3-conda_forge (single precision)
+Group     0 (           SOLU) has  4065 elements
+Group     1 (           SOLV) has 37206 elements
+Group     2 (         SYSTEM) has 41271 elements
+Select a group: Reading frame       0 time    0.000   
+Precision of step5_4.xtc is 0.001 (nm)
+Using output precision of 0.001 (nm)
+Reading frame       1 time  100.000    ->  frame      0 time    0.000      Reading frame       2 time  200.000    ->  frame      1 time  100.000      Reading frame       3 time  300.000    ->  frame      2 time  200.000      Reading frame       4 time  400.000    ->  frame      3 time  300.000      Reading frame       5 time  500.000    ->  frame      4 time  400.000      Reading frame       6 time  600.000    ->  frame      5 time  500.000      Reading frame       7 time  700.000    ->  frame      6 time  600.000      Reading frame       8 time  800.000    ->  frame      7 time  700.000      Reading frame       9 time  900.000    ->  frame      8 time  800.000      Reading frame      10 time 1000.000    ->  frame      9 time  900.000      Last frame         10 time 1000.000   
+ ->  frame     10 time 1000.000      
+Last written: frame     10 time 1000.000
+
+
+GROMACS reminds you: "What if you're wrong about the great Ju Ju at the bottom of the sea?" (Richard Dawkins)
+
+Note that major changes are planned in future for trjconv, to improve usability and utility.
+Select group for output
+Selected 2: 'SYSTEM'

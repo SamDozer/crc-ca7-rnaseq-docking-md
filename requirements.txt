@@ -1,0 +1,13 @@
+# Python packages used by the docking, molecular-dynamics and report scripts.
+# Versions are the ones the analysis was actually run with (Python 3.11).
+# The RNA-seq stage is R / Bioconductor - see 01_RNAseq/scripts/00_install_packages.R.
+numpy==2.4.6
+matplotlib==3.10.9
+pillow==12.2.0
+rdkit==2026.3.3
+meeko==0.7.1
+MDAnalysis==2.10.0
+mdtraj==1.11.1.post1
+networkx==3.6.1
+pymupdf==1.28.2
+python-docx==1.2.0

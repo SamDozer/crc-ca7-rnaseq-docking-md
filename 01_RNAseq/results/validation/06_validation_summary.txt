@@ -1,0 +1,13 @@
+GSE292858 independent validation summary
+validation_cohort: GSE292858 (NUS/NUH Singapore, HiSeq 4000)
+validation_patients_paired: 34
+validation_data_type: batch-corrected TPM (DESeq2 not applicable)
+validation_statistic: per-patient log2(TPM+1) tumour - normal
+candidates_direction_reproduced: 10 of 10
+candidates_significant_BH0.05: 10
+discovery_DEGs_matched: 2256
+signature_direction_agreement: 97.8%
+signature_up_agreement: 96.0%
+signature_down_agreement: 98.7%
+signature_binomial_p: < 2.2e-308 (underflow)
+signature_spearman_rho: 0.768

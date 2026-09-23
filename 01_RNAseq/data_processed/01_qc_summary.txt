@@ -1,0 +1,7 @@
+genes_before_filter: 39376
+genes_removed: 20287
+genes_retained: 19089
+filter_rule: counts >= 10 in at least 6 samples
+design: ~ patient + condition
+PC1_pct_var: 59
+PC2_pct_var: 14

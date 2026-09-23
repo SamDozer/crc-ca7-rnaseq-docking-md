@@ -1,0 +1,16 @@
+check,result,detail
+PSF and solvated PDB have the same atom count,PASS,41271 vs 41271
+"salt is NaCl, not CHARMM-GUI's default KCl",PASS,POT 0   SOD 34   CLA 34
+ligand LIG present in the PSF,PASS,33 particles
+zinc present in the PSF as residue ZN2,PASS,"1, type ZN, charge 2.0"
+ligand has 32 real atoms (22 heavy + 10 H),PASS,32 real + 1 massless virtual site(s): ['LP1']
+ligand net charge is -1 (deprotonated sulfonamide preserved),PASS,-1.0000
+whole system is electroneutral,PASS,-0.0000
+Zn - sulfonamide N distance survived solvation,PASS,1.927 A  (docked 1.927 A)
+all three zinc histidines still coordinating,PASS,HSD94 NE2 1.996 A; HSD96 NE2 2.032 A; HSE119 ND1 2.030 A
+coordination number is 4 (3 His + ligand N-),PASS,4
+no ion parked in the catalytic zinc site (> 6 A from Zn),PASS,nearest ion SOD34 at 22.14 A
+no ion sitting on the ligand (> 6 A from its centroid),PASS,nearest ion SOD34 at 18.30 A
+built system is within 25 % of the pre-build estimate,PASS,"41,271 vs 33,854 estimated"
+no CGenFF penalty above 50 (the 'needs re-optimisation' threshold),FAIL,highest 156.500
+no CGenFF penalty above 10 (the 'note it in the report' threshold),WARN,highest 156.500

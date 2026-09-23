@@ -1,0 +1,95 @@
+================================================================
+FINAL SELECTED DOCKING CANDIDATE
+================================================================
+
+ZINC ID                 : ZINC000000057255
+Compound name           : chlorthalidone
+Molecular formula       : C14H11ClN2O4S
+Molecular weight        : 338.77 g/mol  (PubChem: 338.8)
+SMILES                  : C1=CC=C2C(=C1)C(=O)NC2(C3=CC(=C(C=C3)Cl)S(=O)(=O)N)O
+
+----------------------------------------------------------------
+DOCKING RESULT  (AutoDock4Zn, validated protocol)
+----------------------------------------------------------------
+AD4Zn docking score     : -30.906
+   NOTE: this is a scoring-function value on the AD4 map scale.
+   It is NOT an experimental binding affinity and must never be
+   reported as one. It is also not comparable to Vina scores.
+
+Selected pose rank      : 1   (of 13 poses generated)
+Rank across all 20      : 1 of 20 by score
+Zn - sulfonamide N      : 1.93 A
+   crystallographic reference (J8I in 8Q3U) : 1.94 A
+Top pose coordinates Zn : yes
+Chemical class          : primary sulfonamide
+Zinc coordination       : yes
+
+----------------------------------------------------------------
+MEASURED ACTIVE-SITE CONTACTS  (distances from the saved pose)
+----------------------------------------------------------------
+Zn coordination         : 1 (ligand sulfonamide N at 1.93 A)
+H-bond candidates       : 7
+   ASN62, GLN67, GLN92, HIS94, THR199
+Hydrophobic contacts    : 9 residues
+   TRP5, VAL121, LEU198, HIS64, HIS94, GLN92, THR200, ASN62
+
+The Thr199 contacts are notable: Thr199 is the conserved gatekeeper
+threonine of the carbonic-anhydrase active site and hydrogen-bonds the
+sulfonamide group in essentially all CA-sulfonamide crystal structures.
+Recovering it here is a coherence check on the pose.
+
+----------------------------------------------------------------
+WHY THIS COMPOUND WAS SELECTED
+----------------------------------------------------------------
+Selection did NOT use affinity alone. Applied in order:
+
+1. Mechanistic plausibility - it is a PRIMARY sulfonamide, the only
+   chemical class that can form the anionic zinc coordination that
+   defines carbonic-anhydrase inhibition.
+
+2. Zinc geometry - Zn-N of 1.93 A. This is the closest of all 20
+   compounds to the crystallographic value of 1.94 A, and is
+   comfortably inside the 2.5 A criterion set before the screen.
+
+3. Pose quality - the coordinating pose IS the top-ranked pose
+   (rank 1). For 2 of the 11 zinc-binding compounds (dorzolamide,
+   acetazolamide) the top pose does NOT coordinate and a lower-ranked
+   pose had to be used; chlorthalidone needs no such caveat.
+
+4. Contacts - the pose reproduces the canonical CA sulfonamide binding
+   mode, including Thr199 hydrogen bonding and the Trp5/Val121/Leu198
+   hydrophobic wall.
+
+5. Affinity, used only as a secondary criterion - best score in the
+   screen at -30.906.
+
+----------------------------------------------------------------
+STATUS: CONTROL OR EXPLORATORY CANDIDATE?
+----------------------------------------------------------------
+Chlorthalidone was placed in the TEST tier of the screen, not among the
+five designated positive controls (acetazolamide, methazolamide,
+ethoxzolamide, dorzolamide, brinzolamide).
+
+HOWEVER it must be stated plainly: chlorthalidone is a thiazide-like
+diuretic and a KNOWN carbonic-anhydrase inhibitor. Its CA activity is
+documented in the literature. This selection is therefore a
+COHERENCE / VALIDATION RESULT, not a novel discovery. The screen
+recovered a compound already known to engage this enzyme class, which
+is what a working protocol should do.
+
+It is described as the "selected docking candidate" and the
+"top-ranked mechanistically plausible candidate". It is NOT described
+as the best binder, the best inhibitor, a hit, or a drug.
+
+----------------------------------------------------------------
+INTERPRETATION LIMITS
+----------------------------------------------------------------
+* This is a predicted pose under the AD4Zn model, not a measurement.
+* No experimental affinity was determined or retrieved (ChEMBL was
+  unavailable throughout this work).
+* CA7 is DOWN-regulated in colorectal tumour and is not a therapeutic
+  target in this project. Under the isoform-selectivity framing, a
+  compound predicted to bind CA7 is an OFF-TARGET binder.
+* Nothing here supports any claim that CA7 inhibition treats
+  colorectal cancer.
+================================================================

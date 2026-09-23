@@ -1,0 +1,21 @@
+name,zbg,role,status,n_poses,top_affinity,best_affinity,top_zn_n,min_zn_n,coordinates
+chlorthalidone,primary sulfonamide,test,ok,13,-30.906,-30.906,1.927,1.927,True
+dorzolamide,primary sulfonamide,positive_control,ok,13,-30.261,-30.261,6.56,1.838,True
+indapamide,primary sulfonamide,test,ok,19,-30.002,-30.002,2.219,1.873,True
+brinzolamide,primary sulfonamide,positive_control,ok,18,-29.837,-29.837,2.156,2.052,True
+celecoxib,primary sulfonamide,test,ok,9,-29.597,-29.597,2.17,2.066,True
+hydrochlorothiazide,primary sulfonamide,test,ok,12,-29.517,-29.517,2.193,1.825,True
+furosemide,primary sulfonamide,test,ok,19,-29.391,-29.391,1.975,1.891,True
+ethoxzolamide,primary sulfonamide,positive_control,ok,15,-28.44,-28.44,2.192,2.028,True
+acetazolamide,primary sulfonamide,positive_control,ok,15,-28.436,-28.436,5.077,2.097,True
+methazolamide,primary sulfonamide,positive_control,ok,15,-28.332,-28.332,2.19,1.994,True
+sulfanilamide,primary sulfonamide,test,ok,8,-27.729,-27.729,2.214,1.982,True
+sulfisoxazole,secondary sulfonamide,test,ok,15,-29.757,-29.757,5.059,4.33,False
+sulfamerazine,secondary sulfonamide,test,ok,15,-29.145,-29.145,4.313,3.25,False
+sulfamethoxazole,secondary sulfonamide,test,ok,9,-29.13,-29.13,3.342,3.342,False
+sulfapyridine,secondary sulfonamide,test,ok,11,-28.946,-28.946,4.171,3.093,False
+sulfadiazine,secondary sulfonamide,test,ok,15,-28.882,-28.882,4.366,3.242,False
+sulfathiazole,secondary sulfonamide,test,ok,13,-28.419,-28.419,4.365,3.322,False
+propranolol,none,decoy,ok,20,-29.332,-29.332,,,False
+caffeine,none,decoy,ok,2,-27.666,-27.666,,,False
+diazepam,none,decoy,ok,1,-17.293,-17.293,,,False

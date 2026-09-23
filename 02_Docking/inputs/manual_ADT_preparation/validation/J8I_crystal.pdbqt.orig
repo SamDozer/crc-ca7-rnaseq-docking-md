@@ -1,0 +1,61 @@
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  S1_5 
+REMARK    2  A    between atoms: N1_2  and  S1_5 
+REMARK    3  A    between atoms: N2_7  and  C8_16 
+REMARK    4  A    between atoms: N3_10  and  C11_19 
+REMARK       I    between atoms: N3_10  and  C14_22 
+REMARK    5  A    between atoms: N3_10  and  C17_25 
+REMARK    6  A    between atoms: C4_12  and  C7_15 
+REMARK    7  A    between atoms: C7_15  and  C8_16 
+REMARK    8  A    between atoms: C14_22  and  C15_23 
+ROOT
+HETATM    1  N2  J8I A 302      19.400  23.822   2.508  1.00 16.81     0.088 N 
+HETATM    2  C9  J8I A 302      18.796  23.204   1.381  1.00 19.49     0.274 C 
+HETATM    3  C10 J8I A 302      19.726  22.126   0.888  1.00 20.10     0.056 C 
+HETATM    4  C11 J8I A 302      21.187  22.557   0.724  1.00 20.47     0.096 C 
+HETATM    5  C12 J8I A 302      21.710  23.424   1.796  1.00 19.88     0.056 C 
+HETATM    6  C13 J8I A 302      20.658  24.452   2.152  1.00 18.32     0.274 C 
+ENDROOT
+BRANCH   1   7
+HETATM    7  C8  J8I A 302      18.539  24.699   3.301  1.00 13.90     0.277 C 
+BRANCH   7   8
+HETATM    8  C7  J8I A 302      17.197  24.216   3.693  1.00 13.40     0.068 C 
+BRANCH   8   9
+HETATM    9  C4  J8I A 302      16.720  24.969   4.904  1.00 11.62    -0.056 A 
+HETATM   10  C3  J8I A 302      15.933  26.097   4.793  1.00 11.02     0.009 A 
+HETATM   11  C2  J8I A 302      15.467  26.778   5.902  1.00  9.81     0.026 A 
+HETATM   12  C1  J8I A 302      15.810  26.325   7.180  1.00  8.96     0.079 A 
+HETATM   13  C6  J8I A 302      16.629  25.205   7.290  1.00 10.40     0.026 A 
+HETATM   14  C5  J8I A 302      17.067  24.513   6.177  1.00 11.93     0.009 A 
+BRANCH  12  15
+HETATM   15  S1  J8I A 302      15.222  27.151   8.613  1.00  8.16     0.256 S 
+HETATM   16  O1  J8I A 302      16.391  27.771   9.206  1.00  8.68    -0.201 OA
+HETATM   17  O2  J8I A 302      14.173  28.012   8.147  1.00  8.78    -0.201 OA
+BRANCH  15  18
+HETATM   18  N1  J8I A 302      14.637  26.074   9.576  1.00  8.66    -0.324 N 
+HETATM   19  H14 J8I A 302      15.385  25.567  10.004  1.00 14.70     0.169 HD
+HETATM   20  H1  J8I A 302      13.644  25.911   9.744  1.00  0.00     0.169 HD
+ENDBRANCH  15  18
+ENDBRANCH  12  15
+ENDBRANCH   8   9
+ENDBRANCH   7   8
+ENDBRANCH   1   7
+BRANCH   4  21
+HETATM   21  N3  J8I A 302      22.117  21.576   0.106  1.00 20.03    -0.313 N 
+HETATM   22  C14 J8I A 302      22.151  21.445  -1.264  1.00 23.35     0.224 C 
+HETATM   23  O3  J8I A 302      21.451  22.179  -1.997  1.00 26.68    -0.273 OA
+BRANCH  22  24
+HETATM   24  C15 J8I A 302      23.056  20.444  -1.899  1.00 25.80     0.099 C 
+HETATM   25  C16 J8I A 302      22.984  20.505  -3.438  1.00 26.68     0.014 C 
+ENDBRANCH  22  24
+BRANCH  21  26
+HETATM   26  C17 J8I A 302      22.989  20.806   0.912  1.00 23.72     0.037 A 
+HETATM   27  C18 J8I A 302      22.734  19.447   1.089  1.00 28.24     0.030 A 
+HETATM   28  C19 J8I A 302      23.575  18.712   1.899  1.00 30.17     0.002 A 
+HETATM   29  C20 J8I A 302      24.649  19.325   2.520  1.00 29.75     0.000 A 
+HETATM   30  C21 J8I A 302      24.906  20.671   2.356  1.00 26.47     0.002 A 
+HETATM   31  C22 J8I A 302      24.090  21.412   1.525  1.00 24.09     0.030 A 
+ENDBRANCH  21  26
+ENDBRANCH   4  21
+TORSDOF 8

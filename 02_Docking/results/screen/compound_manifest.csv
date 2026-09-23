@@ -1,0 +1,21 @@
+name,zinc_id,role,smiles,mw,xlogp,hbd,hba,rotb,zinc_binding_group,expectation,crystal_evidence
+acetazolamide,ZINC000003813042,positive_control,CC(=O)NC1=NN=C(S1)S(=O)(=O)N,222.3,-0.3,2,7,2,primary sulfonamide,binder,CA7 3ML5 (AZM); CA4 5JN8
+methazolamide,ZINC000100019188,positive_control,CC(=O)N=C1N(N=C(S1)S(=O)(=O)N)C,236.3,0.1,1,6,1,primary sulfonamide,binder,CA4 5KU6 (MZM)
+ethoxzolamide,ZINC000000056721,positive_control,CCOC1=CC2=C(C=C1)N=C(S2)S(=O)(=O)N,258.3,2,1,6,3,primary sulfonamide,binder,CA7 3MDZ (EZL); CA4 5JN9
+dorzolamide,ZINC000001530621,positive_control,CCNC1CC(S(=O)(=O)C2=C1C=C(S2)S(=O)(=O)N)C,324.4,0.4,2,7,3,primary sulfonamide,binder,CA4 3FW3 (ETS)
+brinzolamide,ZINC000003953037,positive_control,CCNC1CN(S(=O)(=O)C2=C1C=C(S2)S(=O)(=O)N)CCCOC,383.5,-0.3,2,9,7,primary sulfonamide,binder,-
+sulfanilamide,ZINC000095576074,test,C1=CC(=CC=C1N)S(=O)(=O)N,172.21,-0.6,2,4,1,primary sulfonamide,binder,-
+sulfamethoxazole,ZINC000000089763,test,CC1=CC(=NO1)NS(=O)(=O)C2=CC=C(C=C2)N,253.28,0.9,2,6,3,secondary sulfonamide,non-binder,-
+sulfadiazine,ZINC000000120319,test,C1=CN=C(N=C1)NS(=O)(=O)C2=CC=C(C=C2)N,250.28,-0.1,2,6,3,secondary sulfonamide,non-binder,-
+sulfathiazole,ZINC000000121458,test,C1=CC(=CC=C1N)S(=O)(=O)NC2=NC=CS2,255.3,0.1,2,6,3,secondary sulfonamide,non-binder,-
+sulfapyridine,ZINC000000002105,test,C1=CC=NC(=C1)NS(=O)(=O)C2=CC=C(C=C2)N,249.29,0,2,5,3,secondary sulfonamide,non-binder,-
+sulfamerazine,ZINC000000057501,test,CC1=NC(=NC=C1)NS(=O)(=O)C2=CC=C(C=C2)N,264.31,0.1,2,6,3,secondary sulfonamide,non-binder,-
+sulfisoxazole,ZINC000096006009,test,CC1=C(ON=C1C)NS(=O)(=O)C2=CC=C(C=C2)N,267.31,1,2,6,3,secondary sulfonamide,non-binder,-
+hydrochlorothiazide,ZINC000000896569,test,C1NC2=CC(=C(C=C2S(=O)(=O)N1)S(=O)(=O)N)Cl,297.7,-0.1,3,7,1,primary sulfonamide,binder,-
+chlorthalidone,ZINC000000057255,test,C1=CC=C2C(=C1)C(=O)NC2(C3=CC(=C(C=C3)Cl)S(=O)(=O)N)O,338.8,0.9,3,5,2,primary sulfonamide,binder,-
+indapamide,ZINC000000643114,test,CC1CC2=CC=CC=C2N1NC(=O)C3=CC(=C(C=C3)Cl)S(=O)(=O)N,365.8,2.9,2,5,3,primary sulfonamide,binder,-
+celecoxib,ZINC000002570895,test,CC1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,381.4,3.4,1,7,3,primary sulfonamide,binder,-
+furosemide,ZINC000000035804,test,C1=COC(=C1)CNC2=CC(=C(C=C2C(=O)O)S(=O)(=O)N)Cl,330.74,2,3,7,5,primary sulfonamide,binder,-
+caffeine,ZINC000000001084,decoy,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,194.19,-0.1,0,3,0,none,non-binder,-
+propranolol,ZINC000000020240,decoy,CC(C)NCC(COC1=CC=CC2=CC=CC=C21)O,259.34,3,2,3,6,none,non-binder,-
+diazepam,ZINC000000006427,decoy,CN1C(=O)CN=C(C2=C1C=CC(=C2)Cl)C3=CC=CC=C3,284.74,3,0,2,1,none,non-binder,-

@@ -1,0 +1,37 @@
+REMARK  GENERATE LIGAND                                                               
+REMARK   DATE:     8/18/26     12:59:33      CREATED BY USER: charmm-gui              
+ATOM      1  C1  LIG L   1      14.852  24.524   5.305  1.00  0.00      LIG 
+ATOM      2  C2  LIG L   1      15.185  24.751   6.667  1.00  0.00      LIG 
+ATOM      3  C3  LIG L   1      15.589  26.014   7.166  1.00  0.00      LIG 
+ATOM      4  C4  LIG L   1      15.621  27.096   6.258  1.00  0.00      LIG 
+ATOM      5  C5  LIG L   1      15.279  26.907   4.922  1.00  0.00      LIG 
+ATOM      6  C6  LIG L   1      14.907  25.649   4.450  1.00  0.00      LIG 
+ATOM      7  CL  LIG L   1      16.037  28.723   6.721  1.00  0.00      LIG 
+ATOM      8  C7  LIG L   1      14.414  23.139   4.852  1.00  0.00      LIG 
+ATOM      9  C8  LIG L   1      16.251  19.669   6.592  1.00  0.00      LIG 
+ATOM     10  C9  LIG L   1      17.104  20.581   5.966  1.00  0.00      LIG 
+ATOM     11  C10 LIG L   1      14.875  19.910   6.617  1.00  0.00      LIG 
+ATOM     12  C11 LIG L   1      16.597  21.744   5.379  1.00  0.00      LIG 
+ATOM     13  C12 LIG L   1      14.360  21.075   6.063  1.00  0.00      LIG 
+ATOM     14  C13 LIG L   1      15.230  22.027   5.470  1.00  0.00      LIG 
+ATOM     15  C14 LIG L   1      12.986  21.571   5.873  1.00  0.00      LIG 
+ATOM     16  O1  LIG L   1      11.920  21.024   6.178  1.00  0.00      LIG 
+ATOM     17  N1  LIG L   1      13.124  22.862   5.467  1.00  0.00      LIG 
+ATOM     18  O2  LIG L   1      14.489  23.026   3.435  1.00  0.00      LIG 
+ATOM     19  S   LIG L   1      16.050  26.086   8.921  1.00  0.00      LIG 
+ATOM     20  O3  LIG L   1      16.755  24.871   9.265  1.00  0.00      LIG 
+ATOM     21  O4  LIG L   1      16.742  27.317   9.226  1.00  0.00      LIG 
+ATOM     22  N2  LIG L   1      14.633  26.181   9.647  1.00  0.00      LIG 
+ATOM     23  H1  LIG L   1      15.173  23.914   7.357  1.00  0.00      LIG 
+ATOM     24  H2  LIG L   1      15.307  27.757   4.259  1.00  0.00      LIG 
+ATOM     25  H3  LIG L   1      14.639  25.551   3.408  1.00  0.00      LIG 
+ATOM     26  H4  LIG L   1      16.660  18.784   7.061  1.00  0.00      LIG 
+ATOM     27  H5  LIG L   1      18.170  20.395   5.959  1.00  0.00      LIG 
+ATOM     28  H6  LIG L   1      14.198  19.220   7.099  1.00  0.00      LIG 
+ATOM     29  H7  LIG L   1      17.275  22.460   4.934  1.00  0.00      LIG 
+ATOM     30  H8  LIG L   1      12.255  23.302   5.205  1.00  0.00      LIG 
+ATOM     31  H9  LIG L   1      15.399  23.203   3.187  1.00  0.00      LIG 
+ATOM     32  H10 LIG L   1      14.704  27.037  10.148  1.00  0.00      LIG 
+ATOM     33  LP1 LIG L   1      16.428  30.256   7.156  1.00  0.00      LIG 
+TER      34      LIG      1
+END

@@ -1,0 +1,147 @@
+PyMOL session transcript — CA7 receptor preparation from PDB 8Q3U
+Captured 2026-08-15. Reproduced verbatim as the primary record of what was run.
+Commands that produced errors or zero results are retained deliberately; they are
+explained in DOCKING_RECORD.md section 8.
+================================================================================
+
+PyMOL>count_atoms ca7_docking and chain A
+ count_atoms: 4219 atoms
+PyMOL>count_atoms ca7_docking and not chain A
+ count_atoms: 0 atoms
+PyMOL>select J8I_docking, ca7_docking and resn J8I
+ Selector: selection "J8I_docking" defined with 57 atoms.
+PyMOL>remove J8I_docking
+ Remove: eliminated 57 atoms in model "ca7_docking".
+PyMOL>show sticks, ca7_docking
+PyMOL>create ca7_docking, 8Q3U
+ Selector: found 4459 atoms.
+PyMOL>remove ca7_docking and resn J8I
+ Remove: eliminated 57 atoms in model "ca7_docking".
+PyMOL>remove ca7_docking and resn GOL
+ Remove: eliminated 12 atoms in model "ca7_docking".
+PyMOL>remove solvent and ca7_docking
+ Remove: eliminated 171 atoms in model "ca7_docking".
+PyMOL>count_atoms ca7_docking and elem Zn
+ count_atoms: 1 atoms
+PyMOL>select zinc_check, ca7_docking and elem Zn
+ Selector: selection "zinc_check" defined with 1 atoms.
+PyMOL>count_atoms zinc_check
+ count_atoms: 1 atoms
+PyMOL>disable 8Q3U
+PyMOL>show cartoon, ca7_docking
+PyMOL>show spheres, ca7_docking and elem Zn
+PyMOL>color gray, ca7_docking and elem Zn
+ Executive: Colored 1 atom.
+PyMOL>count_atoms ca7_docking and resn J8I
+ count_atoms: 0 atoms
+PyMOL>count_atoms ca7_docking and resn GOL
+ count_atoms: 0 atoms
+PyMOL>count_atoms ca7_docking and solvent
+ count_atoms: 0 atoms
+PyMOL>count_atoms ca7_docking and elem Zn
+ count_atoms: 1 atoms
+PyMOL>save CA7_docking_clean.pdb, ca7_docking
+ Save: wrote "CA7_docking_clean.pdb".
+PyMOL>count_atoms ca7_docking and chain A
+ count_atoms: 4219 atoms
+PyMOL>count_atoms ca7_docking and not chain A
+ count_atoms: 0 atoms
+PyMOL>count_atoms ca7_docking and polymer.protein
+ count_atoms: 4218 atoms
+PyMOL>count_atoms ca7_docking and polymer.protein and chain A
+ count_atoms: 4218 atoms
+PyMOL>count_atoms ca7_docking and polymer.protein and name CA
+ count_atoms: 272 atoms
+PyMOL>select zn_site, ca7_docking within 4 of elem Zn
+ Selector: selection "zn_site" defined with 21 atoms.
+PyMOL>show sticks, zn_site
+PyMOL>show spheres, elem Zn
+PyMOL>zoom zn_site, 8
+PyMOL>label zn_site and name CA, "%s%s" % (resn,resi)
+ Label: labelled 0 atoms.
+     [see DOCKING_RECORD.md D-E2 — expected: no alpha carbon lies within 4 A of Zn]
+
+PyMOL>enable 8Q3U
+PyMOL>disable ca7_docking
+PyMOL>show cartoon, 8Q3U
+PyMOL>show sticks, 8Q3U and resn J8I
+PyMOL>show spheres, 8Q3U and elem Zn
+PyMOL>color yellow, 8Q3U and resn J8I
+ Executive: Colored 57 atoms.
+PyMOL>color gray, 8Q3U and elem Zn
+ Executive: Colored 1 atom.
+PyMOL>zoom 8Q3U and resn J8I, 8
+
+PyMOL>iterate zn_site, print(resn, resi, name, elem, distance('ca7_docking and elem Zn'))
+Traceback (most recent call last):
+  File "...\pymol\editing.py", line 1528, in iterate
+    return _cmd.alter(_self._COb, selection, expression, True,
+  File "", line 1, in <module>
+NameError: name 'distance' is not defined
+     [see DOCKING_RECORD.md D-E1 — 'distance' is not available in the iterate namespace]
+
+PyMOL>iterate zn_site, print(resn, resi, name, elem)
+HIS 94 CD2 C
+HIS 94 CE1 C
+HIS 94 NE2 N
+HIS 94 HD2 H
+HIS 94 HE1 H
+HIS 96 CD2 C
+HIS 96 CE1 C
+HIS 96 NE2 N
+HIS 96 HD2 H
+HIS 96 HE1 H
+GLU 106 OE1 O
+HIS 119 CB C
+HIS 119 CG C
+HIS 119 ND1 N
+HIS 119 CE1 C
+HIS 119 HB2 H
+HIS 119 HB3 H
+HIS 119 HE1 H
+THR 199 OG1 O
+THR 199 HG1 H
+ZN 301 ZN ZN
+ Iterate: iterated over 21 atoms.
+
+PyMOL>select pocket, 8Q3U within 5 of resn J8I
+ Selector: selection "pocket" defined with 212 atoms.
+PyMOL>show sticks, pocket
+PyMOL>show sticks, 8Q3U and resn J8I
+PyMOL>show spheres, 8Q3U and elem Zn
+PyMOL>color yellow, 8Q3U and resn J8I
+ Executive: Colored 57 atoms.
+PyMOL>color gray, 8Q3U and elem Zn
+ Executive: Colored 1 atom.
+PyMOL>zoom 8Q3U and resn J8I, 8
+
+PyMOL>disable 8Q3U
+PyMOL>enable ca7_docking
+PyMOL>count_atoms ca7_docking
+ count_atoms: 4219 atoms
+PyMOL>count_atoms ca7_docking and resn J8I
+ count_atoms: 0 atoms
+PyMOL>count_atoms ca7_docking and resn GOL
+ count_atoms: 0 atoms
+PyMOL>count_atoms ca7_docking and solvent
+ count_atoms: 0 atoms
+PyMOL>count_atoms ca7_docking and elem Zn
+ count_atoms: 1 atoms
+PyMOL>save CA7_docking_clean.pdb, ca7_docking
+ Save: wrote "CA7_docking_clean.pdb".
+
+================================================================================
+SEQADV records extracted from 8q3u.pdb
+================================================================================
+SEQADV 8Q3U MET A   -3  UNP  P43166              INITIATING METHIONINE
+SEQADV 8Q3U GLY A   -2  UNP  P43166              EXPRESSION TAG
+SEQADV 8Q3U SER A  183  UNP  P43166    CYS   185 ENGINEERED MUTATION
+SEQADV 8Q3U SER A  217  UNP  P43166    CYS   219 ENGINEERED MUTATION
+SEQADV 8Q3U LEU A  263  UNP  P43166              EXPRESSION TAG
+SEQADV 8Q3U GLU A  264  UNP  P43166              EXPRESSION TAG
+SEQADV 8Q3U HIS A  265  UNP  P43166              EXPRESSION TAG
+SEQADV 8Q3U HIS A  266  UNP  P43166              EXPRESSION TAG
+SEQADV 8Q3U HIS A  267  UNP  P43166              EXPRESSION TAG
+SEQADV 8Q3U HIS A  268  UNP  P43166              EXPRESSION TAG
+SEQADV 8Q3U HIS A  269  UNP  P43166              EXPRESSION TAG
+SEQADV 8Q3U HIS A  270  UNP  P43166              EXPRESSION TAG

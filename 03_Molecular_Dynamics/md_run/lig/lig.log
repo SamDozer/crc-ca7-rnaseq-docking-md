@@ -1,0 +1,8 @@
+CHARMM General Force Field (CGenFF) program version 4.0
+released June 2024
+Copyright (C) 2020 SilcBio LLC
+and University of Maryland, School of Pharmacy. All Rights Reserved.
+
+readmol2 warning: non-unique atoms were renamed; run with -v for details.
+Now processing molecule chlortha ...
+attype warning: sulfoximine not explicitly supported

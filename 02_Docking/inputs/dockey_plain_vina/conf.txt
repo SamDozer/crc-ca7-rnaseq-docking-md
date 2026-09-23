@@ -1,0 +1,11 @@
+receptor = rec/rec.pdbqt
+
+center_x = 19.409  
+center_y = 23.598  
+center_z = 3.367  
+
+size_x = 30
+size_y = 30
+size_z = 30
+
+exhaustiveness = 32

@@ -1,0 +1,40 @@
+# --- OS / editors -----------------------------------------------------------
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+*.bak
+
+# --- Python / R / Jupyter ----------------------------------------------------
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.Rhistory
+.RData
+.Rproj.user/
+
+# --- third-party binaries (not redistributed; see 02_Docking/tools/README.md) --
+*.exe
+AD4Zn.dat
+
+# --- regenerable intermediates (see "Not in this repository" in README.md) ----
+01_RNAseq/data_processed/*.rds
+*.map
+03_Molecular_Dynamics/md_run/*.cpt
+03_Molecular_Dynamics/md_run/*.trr
+03_Molecular_Dynamics/md_run/*.tpr
+03_Molecular_Dynamics/md_run/.*_offsets.npz
+03_Molecular_Dynamics/md_run/**/.*_offsets.npz
+03_Molecular_Dynamics/md_run/**/.*.lock
+03_Molecular_Dynamics/md_run/step4.*.gro
+03_Molecular_Dynamics/md_run/step5_*.gro
+03_Molecular_Dynamics/md_run/step4.1_equilibration.xtc
+03_Molecular_Dynamics/md_run/step4.2_equilibration_npt.xtc
+03_Molecular_Dynamics/charmm-gui_*/*/toppar/
+03_Molecular_Dynamics/charmm-gui_*/*/gromacs/
+03_Molecular_Dynamics/charmm-gui_*/*/openmm/
+
+# --- report build intermediates --------------------------------------------
+04_Report/build/report.html
+04_Report/build/pages/
+04_Report/build/check_*.png

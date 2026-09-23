@@ -1,0 +1,18 @@
+type,ligand_atom,partner,distance,angle
+Zn coordination,N,ZN 301,1.93,
+H-bond candidate,O,ASN62 ND2,2.98,161.0
+H-bond candidate,N,GLN92 NE2,3.42,144.0
+H-bond candidate,N,HIS94 ND1,3.5,122.0
+H-bond candidate,O,GLN67 OE1,3.1,165.0
+H-bond candidate,O,THR199 N,2.96,125.0
+H-bond candidate,O,THR199 N,2.65,153.0
+H-bond candidate,N,THR199 OG1,2.78,125.0
+hydrophobic contact,C,TRP5,3.35,
+hydrophobic contact,C,VAL121,3.37,
+hydrophobic contact,C,LEU198,3.53,
+hydrophobic contact,C,HIS64,3.55,
+hydrophobic contact,C,HIS94,3.56,
+hydrophobic contact,C,GLN92,3.76,
+hydrophobic contact,C,THR200,3.88,
+hydrophobic contact,C,ASN62,4.31,
+hydrophobic contact,C,SER65,4.35,

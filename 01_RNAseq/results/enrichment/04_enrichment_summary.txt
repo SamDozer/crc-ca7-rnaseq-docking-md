@@ -1,0 +1,10 @@
+universe_size: 19089
+up_genes: 894
+down_genes: 1960
+GO_BP_up_terms: 78
+GO_BP_down_terms: 132
+KEGG_up_pathways: 6
+KEGG_down_pathways: 50
+GSEA_significant_sets: 1661
+GSEA_ranking_statistic: DESeq2 Wald stat
+GSEA_seed: 42

@@ -1,0 +1,21 @@
+name,zinc_id,role,zinc_binding_group,atoms,hydrogens,net_charge,torsdof,sulfonamide_N_type,expected,verdict,atom_types
+acetazolamide,ZINC000003813042,positive_control,primary sulfonamide,15,2,-1.001,3,NA,NA,OK,A:2 C:2 HD:2 N:1 NA:3 OA:3 S:2
+methazolamide,ZINC000100019188,positive_control,primary sulfonamide,15,1,-1.0,3,NA,NA,OK,A:2 C:3 HD:1 N:1 NA:3 OA:3 S:2
+ethoxzolamide,ZINC000000056721,positive_control,primary sulfonamide,17,1,-1.001,4,NA,NA,OK,A:7 C:2 HD:1 NA:2 OA:3 S:2
+dorzolamide,ZINC000001530621,positive_control,primary sulfonamide,21,2,-1.001,4,NA,NA,OK,A:4 C:6 HD:2 NA:2 OA:4 S:3
+brinzolamide,ZINC000003953037,positive_control,primary sulfonamide,25,2,-1.0,8,NA,NA,OK,A:4 C:8 HD:2 NA:3 OA:5 S:3
+sulfanilamide,ZINC000095576074,test,primary sulfonamide,14,3,-1.001,3,NA,NA,OK,A:6 HD:3 N:1 NA:1 OA:2 S:1
+sulfamethoxazole,ZINC000000089763,test,secondary sulfonamide,20,3,-0.0,4,N,N,OK,A:9 C:1 HD:3 N:2 NA:1 OA:3 S:1
+sulfadiazine,ZINC000000120319,test,secondary sulfonamide,20,3,-0.0,4,N,N,OK,A:10 HD:3 N:2 NA:2 OA:2 S:1
+sulfathiazole,ZINC000000121458,test,secondary sulfonamide,19,3,-0.001,4,N,N,OK,A:9 HD:3 N:2 NA:1 OA:2 S:2
+sulfapyridine,ZINC000000002105,test,secondary sulfonamide,20,3,-0.0,4,N,N,OK,A:11 HD:3 N:2 NA:1 OA:2 S:1
+sulfamerazine,ZINC000000057501,test,secondary sulfonamide,21,3,-0.0,4,N,N,OK,A:10 C:1 HD:3 N:2 NA:2 OA:2 S:1
+sulfisoxazole,ZINC000096006009,test,secondary sulfonamide,21,3,-0.0,4,N,N,OK,A:9 C:2 HD:3 N:2 NA:1 OA:3 S:1
+hydrochlorothiazide,ZINC000000896569,test,primary sulfonamide,20,3,-0.999,2,NA,NA,OK,A:6 C:1 Cl:1 HD:3 N:1 NA:2 OA:4 S:2
+chlorthalidone,ZINC000000057255,test,primary sulfonamide,25,3,-0.997,4,NA,NA,OK,A:12 C:2 Cl:1 HD:3 N:1 NA:1 OA:4 S:1
+indapamide,ZINC000000643114,test,primary sulfonamide,26,2,-1.003,4,NA,NA,OK,A:12 C:4 Cl:1 HD:2 N:2 NA:1 OA:3 S:1
+celecoxib,ZINC000002570895,test,primary sulfonamide,27,1,-1.0,5,NA,NA,OK,A:15 C:2 F:3 HD:1 N:1 NA:2 OA:2 S:1
+furosemide,ZINC000000035804,test,primary sulfonamide,24,3,-0.999,7,NA,NA,OK,A:10 C:2 Cl:1 HD:3 N:1 NA:1 OA:5 S:1
+caffeine,ZINC000000001084,decoy,none,14,0,0.002,0,none,none,OK,A:5 C:3 N:3 NA:1 OA:2
+propranolol,ZINC000000020240,decoy,none,21,2,0.001,7,none,none,OK,A:10 C:6 HD:2 NA:1 OA:2
+diazepam,ZINC000000006427,decoy,none,20,0,0.002,1,none,none,OK,A:12 C:4 Cl:1 N:1 NA:1 OA:1

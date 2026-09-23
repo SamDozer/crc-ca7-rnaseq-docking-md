@@ -1,0 +1,9 @@
+Figure 19 - candidate membership in enriched terms
+shown_in_figure: CA4, CA7, CDH3, CLCA4, ETV4, KRT80
+in_enriched_term_but_theme_not_displayed: STC2
+  detail: STC2 -> decidualization; female pregnancy; placenta development
+member_of_no_enriched_term: CGREF1, MS4A12, TMIGD1
+
+NOTE: lack of membership reflects sparse GO/KEGG annotation of highly
+colon-specific genes, not absence of biological relevance. The 10 candidates
+were selected on differential expression, not on pathway membership.

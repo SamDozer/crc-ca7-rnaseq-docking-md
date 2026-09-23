@@ -1,0 +1,49 @@
+item,value,source,status
+genes tested (rows in DESeq2_all_results.csv),"19,089",results/DEG/DESeq2_all_results.csv,verified
+FDR < 0.05 (no fold-change cut),"5,038",recomputed from DESeq2_all_results.csv,verified
+FDR < 0.05 AND |log2FC| >= 1,"2,854",recomputed,verified
+  up-regulated in tumour,894,recomputed,verified
+  down-regulated in tumour,"1,960",recomputed,verified
+saved DEG files agree with recomputation,"2,854 / 894 / 1,960",DESeq2_significant/up/downregulated_DEGs.csv,verified
+CA7 log2FC,-5.061,DESeq2_all_results.csv,verified
+CA7 padj,1.402e-12,DESeq2_all_results.csv,verified
+locked top-10 panel,"KRT80, ETV4, CDH3, STC2, CGREF1, CA4, MS4A12, CLCA4, TMIGD1, CA7",results/DEG/top10_DEGs.csv,verified
+top-10 verified protein-coding,10/10,top10_biotype_verification.csv,verified
+compounds screened,20,results/screen/final_screen_results.csv,verified
+compounds with NO sulfonamide N (no distance measurable),"3: propranolol, caffeine, diazepam",final_screen_results.csv,note
+  none: Zn-N < 2.5 A,0/3,final_screen_results.csv,verified
+  primary sulfonamide: Zn-N < 2.5 A,11/11,final_screen_results.csv,verified
+  secondary sulfonamide: Zn-N < 2.5 A,0/6,final_screen_results.csv,verified
+primary sulfonamides coordinating,11/11,final_screen_results.csv,verified
+non-primary compounds coordinating,0/9,final_screen_results.csv,verified
+primary sulfonamides in the 11 best-scoring,7/11,recomputed from final_screen_results.csv,verified
+"mean affinity, primary sulfonamides",-29.31,recomputed,verified
+"mean affinity, all others",-27.62,recomputed,verified
+chlorthalidone ZINC ID,ZINC000000057255,final_screen_results.csv,verified
+chlorthalidone AD4Zn score,-30.906,final_screen_results.csv,verified
+chlorthalidone Zn-N,1.927 A,final_screen_results.csv,verified
+chlorthalidone pose rank,1,final_screen_results.csv,verified
+chlorthalidone affinity rank of 20,1,recomputed,verified
+receptor atoms (CA7_docking_clean.pdb),"4,219 (4,218 protein + 1 Zn)",structures/CA7_docking_clean.pdb,verified
+grid points x spacing,58x58x58 @ 0.375 A,CA7_screen.gpf,verified
+box side length,21.75 A (22 A rounded),computed from the .gpf,verified
+box centre,"19.409, 23.598, 3.367",CA7_screen.gpf,verified
+MD build: ligand net charge is -1 (deprotonated sulfon,-1.0000,charmmgui_system_verification.csv,verified
+"MD build: salt is NaCl, not CHARMM-GUI's default KCl",POT 0   SOD 34   CLA 34,charmmgui_system_verification.csv,verified
+MD build: Zn - sulfonamide N distance survived solvati,1.927 A  (docked 1.927 A),charmmgui_system_verification.csv,verified
+MD build: all three zinc histidines still coordinating,HSD94 NE2 1.996 A; HSD96 NE2 2.032 A; HS,charmmgui_system_verification.csv,verified
+MD build: no ion parked in the catalytic zinc site (> ,nearest ion SOD34 at 22.14 A,charmmgui_system_verification.csv,verified
+MD frames analysed,"61 (0-6.0 ns, 100 ps spacing)",results/md_distances.csv,verified
+MD Zn-N mean +/- sd,2.214 +/- 0.065 A,md_distances.csv,verified
+MD Zn-N max,2.424 A,md_distances.csv,verified
+MD frames 4-coordinate,61/61,md_distances.csv,verified
+MD Thr199 contact mean,2.849 +/- 0.101 A,md_distances.csv,verified
+MD backbone RMSD mean / max,0.94 / 1.27 A,results/md_rmsd.csv,verified
+MD ligand RMSD mean / max,1.55 / 2.04 A,results/md_rmsd.csv,verified
+MD ligand surface buried,87.9 +/- 1.6 %,results/md_sasa.csv,verified
+MD buried interface area,320.4 +/- 6.4 A^2,results/md_sasa.csv,verified
+MD Ca RMSF mean / max,0.63 / 1.89 A (res 262),results/md_rmsf.csv,verified
+MD ligand RESI charge,-1.000,charmm-gui-8707261082/lig/lig.rtf,verified
+CGenFF parameter penalty,156.500,lig.rtf,verified
+CGenFF charge penalty,110.012,lig.rtf,verified
+DISCREPANCY - box side,"brief says 22 A, files say 21.75 A",see report text,FLAG

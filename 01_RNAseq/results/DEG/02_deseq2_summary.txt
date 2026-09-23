@@ -1,0 +1,11 @@
+design: ~ patient + condition
+contrast: condition cancer vs normal (reference = normal)
+padj_cutoff: 0.05
+lfc_cutoff: 1
+genes_tested: 19089
+na_padj: 0
+sig_padj_only: 5038
+sig_padj_and_lfc: 2854
+upregulated: 894
+downregulated: 1960
+entrez_mapped_to_symbol: 18764 of 19089

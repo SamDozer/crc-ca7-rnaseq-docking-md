@@ -1,0 +1,34 @@
+REMARK J8I redocked with AutoDock4Zn, pose rank 1, affinity -29.526
+REMARK actual docked coordinates - NOT superposed onto the crystal pose
+HETATM    1 N2   J8I D 302      18.982  21.406   4.572  1.00  0.00           N
+HETATM    2 C9   J8I D 302      18.618  20.151   5.129  1.00  0.00           C
+HETATM    3 C10  J8I D 302      19.875  19.342   5.314  1.00  0.00           C
+HETATM    4 C11  J8I D 302      20.803  19.300   4.095  1.00  0.00           C
+HETATM    5 C12  J8I D 302      20.955  20.579   3.378  1.00  0.00           C
+HETATM    6 C13  J8I D 302      19.600  21.244   3.269  1.00  0.00           C
+HETATM    7 C8   J8I D 302      17.947  22.439   4.577  1.00  0.00           C
+HETATM    8 C7   J8I D 302      18.353  23.856   4.457  1.00  0.00           C
+HETATM    9 C4   J8I D 302      17.639  24.679   5.493  1.00  0.00           C
+HETATM   10 C3   J8I D 302      16.492  25.385   5.195  1.00  0.00           C
+HETATM   11 C2   J8I D 302      15.814  26.120   6.149  1.00  0.00           C
+HETATM   12 C1   J8I D 302      16.307  26.167   7.457  1.00  0.00           C
+HETATM   13 C6   J8I D 302      17.481  25.479   7.750  1.00  0.00           C
+HETATM   14 C5   J8I D 302      18.137  24.723   6.797  1.00  0.00           C
+HETATM   15 S1   J8I D 302      15.464  27.074   8.702  1.00  0.00           S
+HETATM   16 O1   J8I D 302      16.474  27.913   9.316  1.00  0.00           O
+HETATM   17 O2   J8I D 302      14.378  27.722   8.024  1.00  0.00           O
+HETATM   18 N1   J8I D 302      14.908  26.052   9.740  1.00  0.00           N
+HETATM   19 H14  J8I D 302      15.663  25.683  10.282  1.00  0.00           H
+HETATM   20 N3   J8I D 302      21.984  18.401   4.174  1.00  0.00           N
+HETATM   21 C14  J8I D 302      21.848  17.151   4.736  1.00  0.00           C
+HETATM   22 O3   J8I D 302      20.732  16.742   5.129  1.00  0.00           O
+HETATM   23 C15  J8I D 302      23.029  16.248   4.851  1.00  0.00           C
+HETATM   24 C16  J8I D 302      23.591  16.224   6.286  1.00  0.00           C
+HETATM   25 C17  J8I D 302      23.232  18.806   3.645  1.00  0.00           C
+HETATM   26 C18  J8I D 302      23.755  18.138   2.539  1.00  0.00           C
+HETATM   27 C19  J8I D 302      24.985  18.524   2.049  1.00  0.00           C
+HETATM   28 C20  J8I D 302      25.679  19.557   2.654  1.00  0.00           C
+HETATM   29 C21  J8I D 302      25.173  20.221   3.753  1.00  0.00           C
+HETATM   30 C22  J8I D 302      23.930  19.864   4.236  1.00  0.00           C
+TER
+END

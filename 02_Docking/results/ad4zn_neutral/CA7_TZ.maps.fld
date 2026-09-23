@@ -1,0 +1,42 @@
+# AVS field file
+#
+# AutoDock Atomic Affinity and Electrostatic Grids
+#
+# Created by C:\Users\Hossam\CRC_docking_project\tools\autodock\autogrid4.exe.
+#
+#SPACING 0.375
+#NELEMENTS 58 58 58
+#CENTER 19.409 23.598 3.367
+#MACROMOLECULE CA7_TZ.pdbqt
+#GRID_PARAMETER_FILE CA7_TZ_neu.gpf
+#
+ndim=3			# number of dimensions in the field
+dim1=59			# number of x-elements
+dim2=59			# number of y-elements
+dim3=59			# number of z-elements
+nspace=3		# number of physical coordinates per point
+veclen=8		# number of affinity values at each point
+data=float		# data type (byte, integer, float, double)
+field=uniform		# field type (uniform, rectilinear, irregular)
+coord 1 file=CA7_TZ.maps.xyz filetype=ascii offset=0
+coord 2 file=CA7_TZ.maps.xyz filetype=ascii offset=2
+coord 3 file=CA7_TZ.maps.xyz filetype=ascii offset=4
+label=A-affinity	# component label for variable 1
+label=C-affinity	# component label for variable 2
+label=OA-affinity	# component label for variable 3
+label=N-affinity	# component label for variable 4
+label=S-affinity	# component label for variable 5
+label=HD-affinity	# component label for variable 6
+label=Electrostatics	# component label for variable 6
+label=Desolvation	# component label for variable 7
+#
+# location of affinity grid files and how to read them
+#
+variable 1 file=CA7_TZ.A.map filetype=ascii skip=6
+variable 2 file=CA7_TZ.C.map filetype=ascii skip=6
+variable 3 file=CA7_TZ.OA.map filetype=ascii skip=6
+variable 4 file=CA7_TZ.N.map filetype=ascii skip=6
+variable 5 file=CA7_TZ.S.map filetype=ascii skip=6
+variable 6 file=CA7_TZ.HD.map filetype=ascii skip=6
+variable 7 file=CA7_TZ.e.map filetype=ascii skip=6
+variable 8 file=CA7_TZ.d.map filetype=ascii skip=6

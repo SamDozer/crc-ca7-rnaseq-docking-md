@@ -1,0 +1,2 @@
+ID,PID,Job,Receptor,Ligand,Affinity,lRMSD,uRMSD,logKi, LE,SILE,FQ,LLE,LELP,Ki,Actives
+1,1,1,CA7_docking_clean,J8I_crystal,-8.005,0.0,0.0,-5.868,0.276,2.915,0.795,5.868,0.0,1.36 uM,

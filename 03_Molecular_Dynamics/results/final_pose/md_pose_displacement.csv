@@ -1,0 +1,7 @@
+group,n_atoms,rmsd_A,max_disp_A
+protein Ca,259,1.114,3.708
+protein backbone,1035,1.118,3.765
+ligand heavy atoms,22,1.594,2.796
+Zn2+,1,0.538,0.538
+zinc histidines (side chains),30,0.681,1.177
+Thr199,7,0.651,0.8

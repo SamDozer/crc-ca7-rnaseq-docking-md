@@ -1,0 +1,20 @@
+check,result,detail
+Zn2+ exists,PASS,"1 atom, at (12.724, 26.040, 9.911)"
+chlorthalidone exists (resname LIG),PASS,32 atoms = 22 heavy + 10 H
+ligand composition is C14 H10 Cl1 N2 O4 S1,PASS,C14 CL1 H10 N2 O4 S1
+no TZ pseudo-atom,PASS,
+no J8I,PASS,
+no glycerol,PASS,
+no crystallographic or bulk water,PASS,
+"no AutoDock-only atom types (A, NA, OA, HD, SA, TZ) in the element column",PASS,elements present: C CL H N O S ZN
+no partial-charge column carried over from PDBQT,PASS,
+all 25 docked atoms are present at their exact docked coordinates,PASS,"25/25 matched, worst deviation 0.000000 A"
+no alternate conformations remain (CHARMM-GUI would see duplicate atoms),PASS,13 side chains had altlocs in 8Q3U; altloc A retained
+protein atom count = the altloc-A subset of the docking receptor,PASS,4036 vs 4036  (4218 before resolving)
+"protein coordinates unchanged (selection only, no movement)",PASS,max deviation 0.000000 A
+Zn coordinates unchanged,PASS,max deviation 0.000000 A
+Zn - sulfonamide N distance is 1.93 A,PASS,1.927 A
+the three annotated Zn-binding histidines are still coordinating,PASS,His94 NE2 1.997 A; His96 NE2 2.032 A; His119 ND1 2.030 A
+zinc coordination number is 4 (tetrahedral: 3 His + ligand N-),PASS,4
+upload file exists and carries no hydrogens on the protein,PASS,"2087 atoms total, 32 of them ligand"
+upload file still contains the Zn2+ and the ligand,PASS,

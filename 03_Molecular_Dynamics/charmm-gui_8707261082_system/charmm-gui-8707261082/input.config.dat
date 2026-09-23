@@ -1,0 +1,1 @@
+{"systype":null,"dimensions":["76","76","76","90.0","90.0","90.0"],"input":["gromacs"],"forcefield":{"type":"c36m","files":["default"],"custom":["lig\/lig.rtf","lig\/lig.prm"]},"hmr":false}
