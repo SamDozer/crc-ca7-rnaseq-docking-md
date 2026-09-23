@@ -9,7 +9,10 @@ docking; and the selected complex is tested for stability with molecular dynamic
 Every stage is documented — including the parts that failed, because those turned out to be
 the most informative.
 
-![Project overview](docs/pipeline_overview.png)
+<p align="center">
+  <a href="docs/pipeline_overview.png"><img src="docs/pipeline_overview.png" alt="Project overview" width="100%"></a>
+</p>
+<p align="center"><sub>Click the picture to open it at full resolution.</sub></p>
 
 ---
 
@@ -100,18 +103,64 @@ formal charge — caught by auditing the generated topology, and rebuilt from SD
 
 ## Selected figures
 
+Click any figure to open it at full size.
+
+### RNA-seq and enrichment
+
 <table>
 <tr>
-<td width="50%"><img src="01_RNAseq/figures/Figure_07_volcano.png" alt="Volcano plot"><br><sub><b>Differential expression</b> — 2,854 genes at FDR &lt; 0.05 and |log₂FC| ≥ 1.</sub></td>
-<td width="50%"><img src="02_Docking/results/figures/Figure_D2_J8I_redocking_validation.png" alt="J8I redocking"><br><sub><b>Redocking control</b> — crystal vs AutoDock4Zn pose, no superposition. Zinc anchor reproduced, tail not: a partial validation.</sub></td>
+<td width="50%"><a href="01_RNAseq/figures/Figure_03_PCA.png"><img src="01_RNAseq/figures/Figure_03_PCA.png" alt="PCA"></a><br><sub><b>PCA</b> — PC1 (59 %) separates tumour from normal; one tumour sample (AMC_5) sits with the normals and was flagged and kept.</sub></td>
+<td width="50%"><a href="01_RNAseq/figures/Figure_07_volcano.png"><img src="01_RNAseq/figures/Figure_07_volcano.png" alt="Volcano plot"></a><br><sub><b>Differential expression</b> — 2,854 genes at FDR &lt; 0.05 and |log₂FC| ≥ 1 (894 up, 1,960 down).</sub></td>
 </tr>
 <tr>
-<td><img src="02_Docking/results/figures/Figure_D7_affinity_vs_ZnN.png" alt="Score versus geometry"><br><sub><b>The central docking result</b> — classes separate on Zn–N geometry, not on score.</sub></td>
-<td><img src="02_Docking/results/figures/Figure_D3_final_candidate_binding_mode.png" alt="Chlorthalidone pose"><br><sub><b>Selected pose</b> — chlorthalidone coordinating the catalytic zinc, H-bonded to Thr199.</sub></td>
+<td><a href="01_RNAseq/figures/Figure_09_DEG_heatmap.png"><img src="01_RNAseq/figures/Figure_09_DEG_heatmap.png" alt="DEG heatmap"></a><br><sub><b>Top DEG heatmap</b> — the strongest up- and down-regulated genes across all twelve samples.</sub></td>
+<td><a href="01_RNAseq/figures/Figure_11_top10_paired_expression.png"><img src="01_RNAseq/figures/Figure_11_top10_paired_expression.png" alt="Paired expression"></a><br><sub><b>Paired expression</b> — each line joins one patient's tumour to their own matched normal, for the ten panel genes; AMC_5 is the flat outlier.</sub></td>
 </tr>
 <tr>
-<td><img src="03_Molecular_Dynamics/results/Figure_M1_zinc_coordination.png" alt="Zinc coordination over 6 ns"><br><sub><b>MD</b> — the zinc shell over 6 ns; four-coordinate in every frame.</sub></td>
-<td><img src="03_Molecular_Dynamics/results/Figure_M8_pocket_surface.png" alt="Ligand in the pocket"><br><sub><b>MD final frame</b> — 87.9 % of the ligand surface buried in the pocket.</sub></td>
+<td><a href="01_RNAseq/figures/Figure_12_GO_BP_upregulated.png"><img src="01_RNAseq/figures/Figure_12_GO_BP_upregulated.png" alt="GO BP up"></a><br><sub><b>GO Biological Process, up in tumour</b> — nuclear division, chromosome segregation and DNA replication.</sub></td>
+<td><a href="01_RNAseq/figures/Figure_13_GO_BP_downregulated.png"><img src="01_RNAseq/figures/Figure_13_GO_BP_downregulated.png" alt="GO BP down"></a><br><sub><b>GO Biological Process, down in tumour</b> — loss of differentiated-epithelium and transport functions.</sub></td>
+</tr>
+<tr>
+<td><a href="01_RNAseq/figures/Figure_16_GSEA_NES.png"><img src="01_RNAseq/figures/Figure_16_GSEA_NES.png" alt="GSEA"></a><br><sub><b>GSEA</b> — ribosome biogenesis and DNA replication activated; immune/lymphoid programmes suppressed (all FDR &lt; 0.05).</sub></td>
+<td><a href="01_RNAseq/figures/Figure_15_KEGG_downregulated.png"><img src="01_RNAseq/figures/Figure_15_KEGG_downregulated.png" alt="KEGG down"></a><br><sub><b>KEGG, down in tumour</b> — receptor signalling, immune, bile-secretion and drug-metabolism pathways.</sub></td>
+</tr>
+<tr>
+<td><a href="01_RNAseq/figures/Figure_18_independent_validation.png"><img src="01_RNAseq/figures/Figure_18_independent_validation.png" alt="Independent validation"></a><br><sub><b>Independent validation</b> — the locked panel reproduced 10/10 in the 34-patient GSE292858 cohort.</sub></td>
+<td><a href="01_RNAseq/figures/Figure_19_integrated_pathway_gene_network.png"><img src="01_RNAseq/figures/Figure_19_integrated_pathway_gene_network.png" alt="Pathway-gene network"></a><br><sub><b>Pathway–gene network</b> — which genes drive each enriched programme; CA7 sits in the nitrogen-metabolism module.</sub></td>
+</tr>
+</table>
+
+### Docking
+
+<table>
+<tr>
+<td width="50%"><a href="02_Docking/results/figures/Figure_D2_J8I_redocking_validation.png"><img src="02_Docking/results/figures/Figure_D2_J8I_redocking_validation.png" alt="J8I redocking"></a><br><sub><b>Redocking control</b> — crystal vs AutoDock4Zn pose, no superposition. Zinc anchor reproduced, tail not: a partial validation.</sub></td>
+<td width="50%"><a href="02_Docking/results/figures/Figure_D7_affinity_vs_ZnN.png"><img src="02_Docking/results/figures/Figure_D7_affinity_vs_ZnN.png" alt="Score versus geometry"></a><br><sub><b>The central docking result</b> — classes separate on Zn–N geometry, not on score.</sub></td>
+</tr>
+<tr>
+<td><a href="02_Docking/results/figures/Figure_D3_final_candidate_binding_mode.png"><img src="02_Docking/results/figures/Figure_D3_final_candidate_binding_mode.png" alt="Chlorthalidone pose"></a><br><sub><b>Selected pose</b> — chlorthalidone coordinating the catalytic zinc, H-bonded to Thr199.</sub></td>
+<td><a href="02_Docking/results/figures/Figure_D4_final_candidate_2D_interactions.png"><img src="02_Docking/results/figures/Figure_D4_final_candidate_2D_interactions.png" alt="Active-site contacts"></a><br><sub><b>Active-site contacts</b> — measured distances of the docked chlorthalidone pose.</sub></td>
+</tr>
+</table>
+
+### Molecular dynamics (6 ns)
+
+<table>
+<tr>
+<td width="50%"><a href="03_Molecular_Dynamics/results/Figure_M1_zinc_coordination.png"><img src="03_Molecular_Dynamics/results/Figure_M1_zinc_coordination.png" alt="Zinc coordination over 6 ns"></a><br><sub><b>Zinc shell</b> — Zn–N 2.214 ± 0.065 Å; four-coordinate in 61/61 frames.</sub></td>
+<td width="50%"><a href="03_Molecular_Dynamics/results/Figure_M2_rmsd.png"><img src="03_Molecular_Dynamics/results/Figure_M2_rmsd.png" alt="RMSD"></a><br><sub><b>RMSD</b> — protein backbone 0.94 Å and ligand 1.55 Å on average.</sub></td>
+</tr>
+<tr>
+<td><a href="03_Molecular_Dynamics/results/Figure_M3_rmsf.png"><img src="03_Molecular_Dynamics/results/Figure_M3_rmsf.png" alt="RMSF"></a><br><sub><b>RMSF</b> — mean Cα fluctuation 0.63 Å; the largest (1.89 Å) at residue 262.</sub></td>
+<td><a href="03_Molecular_Dynamics/results/Figure_M5_sasa.png"><img src="03_Molecular_Dynamics/results/Figure_M5_sasa.png" alt="SASA"></a><br><sub><b>SASA</b> — 87.9 ± 1.6 % of the ligand surface buried; interface 320.4 ± 6.4 Å².</sub></td>
+</tr>
+<tr>
+<td><a href="03_Molecular_Dynamics/results/Figure_M4_summary.png"><img src="03_Molecular_Dynamics/results/Figure_M4_summary.png" alt="Stability summary"></a><br><sub><b>Stability summary</b> — Zn–N distance, Thr199 contact, radius of gyration and zinc coordination number over 6 ns.</sub></td>
+<td><a href="03_Molecular_Dynamics/results/Figure_M6_final_pose.png"><img src="03_Molecular_Dynamics/results/Figure_M6_final_pose.png" alt="Final pose"></a><br><sub><b>Final frame</b> — chlorthalidone at 6 ns, still coordinating the zinc.</sub></td>
+</tr>
+<tr>
+<td><a href="03_Molecular_Dynamics/results/Figure_M7_pose_overlay.png"><img src="03_Molecular_Dynamics/results/Figure_M7_pose_overlay.png" alt="Start vs end"></a><br><sub><b>Start vs end</b> — the 0 ns and 6 ns poses in the same view.</sub></td>
+<td><a href="03_Molecular_Dynamics/results/Figure_M8_pocket_surface.png"><img src="03_Molecular_Dynamics/results/Figure_M8_pocket_surface.png" alt="Ligand in the pocket"></a><br><sub><b>Pocket surface</b> — the ligand enclosed in the active site at 6 ns.</sub></td>
 </tr>
 </table>
 
