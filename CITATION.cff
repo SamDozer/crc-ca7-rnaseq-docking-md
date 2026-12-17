@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "From RNA-seq to a simulated protein-ligand complex: colorectal cancer and carbonic anhydrase VII"
+type: software
+authors:
+  - given-names: Hossam M.
+    family-names: El-Basiouny
+repository-code: "https://github.com/SamDozer/crc-ca7-rnaseq-docking-md"
+license: MIT
+abstract: >-
+  An end-to-end computational study that follows one gene from a
+  transcriptomic signal to a structural hypothesis. Paired tumour/normal
+  RNA-seq from colorectal cancer (GSE50760, DESeq2 with a patient-blocked
+  design) is interpreted with GO, KEGG and GSEA enrichment; a ten-gene panel
+  is locked and reproduced in an independent cohort; carbonic anhydrase VII
+  (CA7) is carried into zinc-aware docking with AutoDock4Zn; and the selected
+  complex is tested for stability with GROMACS molecular dynamics. Every
+  stage is documented, including the parts that failed, and every reported
+  number is re-derived from the result files.
+keywords:
+  - colorectal cancer
+  - RNA-seq
+  - differential expression
+  - carbonic anhydrase VII
+  - molecular docking
+  - AutoDock4Zn
+  - molecular dynamics
+  - GROMACS
