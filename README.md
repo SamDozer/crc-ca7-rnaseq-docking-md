@@ -1,5 +1,7 @@
 # From RNA-seq to a simulated protein–ligand complex: colorectal cancer and carbonic anhydrase VII
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25343783.svg)](https://doi.org/10.5281/zenodo.25343783)
+
 An end-to-end computational study that follows one gene from a transcriptomic signal to a
 structural hypothesis. Paired tumour/normal RNA-seq from colorectal cancer identifies the
 biology; functional enrichment interprets it; a ten-gene panel is locked and reproduced in an
@@ -273,6 +275,12 @@ to a sulfoximine (penalty 156.5); and there is a single 6 ns trajectory. The ful
 ## Author
 
 **Hossam Mahmoud El-Basiouny** — all analyses, figures, records and the report.
+
+## Citation
+
+El-Basiouny, H. M. (2026). *From RNA-seq to a simulated protein–ligand complex: colorectal cancer and carbonic anhydrase VII* (Version 1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25343783
+
+The DOI above always points to the latest version; v1.0 also has its own DOI, [10.5281/zenodo.25343784](https://doi.org/10.5281/zenodo.25343784). The details are in [`CITATION.cff`](CITATION.cff), which GitHub's "Cite this repository" button reads.
 
 ## Acknowledgements
 

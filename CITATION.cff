@@ -7,6 +7,7 @@ authors:
     family-names: El-Basiouny
 repository-code: "https://github.com/SamDozer/crc-ca7-rnaseq-docking-md"
 license: MIT
+doi: 10.5281/zenodo.25343783
 abstract: >-
   An end-to-end computational study that follows one gene from a
   transcriptomic signal to a structural hypothesis. Paired tumour/normal
